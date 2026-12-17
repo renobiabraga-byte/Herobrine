@@ -1,0 +1,15 @@
+HEROBRINE - Mod Forge 1.20.1 (Forge 47.3.0)
+
+O QUE FAZ
+- Ao entrar no mundo pela 1a vez: livro "A Lenda do Herobrine" (autor Notch), 10 paginas.
+- A cada 15 minutos de jogo o Herobrine aparece na sua frente e toca o som.
+  1a aparicao: parado | 2a: ataca | 3a em diante: criatura que mata com 1 golpe.
+- Comandos de teste (precisa de cheats): /herobrine livro, /herobrine aparecer, /herobrine resetar
+
+COMO GERAR O .JAR (o arquivo que vai na pasta mods)
+Opcao A - no PC com JDK 17:  gradle build   (o jar sai em build/libs/herobrine-1.0.0.jar)
+Opcao B - sem instalar nada: crie um repositorio no GitHub, envie TODOS os arquivos desta pasta
+          (inclusive a pasta .github), abra a aba Actions > Build > Run workflow.
+          Quando terminar, baixe o artefato "herobrine-mod" (dentro tem o .jar).
+
+Para mudar o tempo: INTERVALO em src/main/java/com/herobrine/Aparicoes.java
